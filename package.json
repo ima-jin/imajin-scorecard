@@ -11,7 +11,9 @@
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
     "check:db-pools": "node scripts/ci-guard-db-pools.mjs",
-    "test:db-pools": "node --test scripts/__tests__/ci-guard-db-pools.test.mjs"
+    "test:db-pools": "node --test scripts/__tests__/ci-guard-db-pools.test.mjs",
+    "test:db-policy": "node --test scripts/__tests__/db-pool-policy.test.mjs",
+    "check:db-client-bundle": "node scripts/check-db-client-bundle.mjs"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.1",
@@ -20,7 +22,8 @@
     "next": "^14.2.0",
     "nodemailer": "^6.9.0",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "@ima-jin/db": "^0.9.6"
   },
   "devDependencies": {
     "@types/node": "^20",

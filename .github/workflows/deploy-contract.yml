@@ -24,3 +24,8 @@ jobs:
         run: |
           npm run check:db-pools
           npm run test:db-pools
+      - name: Shared DB policy and app build
+        run: |
+          npm run test:db-policy
+          npm run build
+          npm run check:db-client-bundle
