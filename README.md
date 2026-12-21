@@ -61,3 +61,8 @@ See `src/db/schema.ts` for full Drizzle ORM schema definition.
 - [ ] Results page generator (per-tier dynamic content)
 - [ ] Dashboard analytics (response counts, conversion rates)
 - [ ] App registration in Imajin registry (get APP_ID, APP_DID)
+
+## Shared database pool
+The published `@ima-jin/db/server` package (`^0.9.6`) owns the bounded, HMR-safe process singleton.
+`DB_POOL_MAX` defaults to **1** and other allocations fail before client creation.
+Only browser-safe policy/types may be imported from `@ima-jin/db/client`.
